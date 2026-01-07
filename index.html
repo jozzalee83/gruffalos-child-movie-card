@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gruffalo's Child Movie</title>
+    <style>
+        body { 
+            font-family: 'Comic Sans MS', cursive, sans-serif; 
+            text-align: center; 
+            background-color: #e3f2fd; 
+            color: #0d47a1;
+            padding: 50px 20px;
+        }
+        .movie-card {
+            border: 8px solid #90caf9;
+            border-radius: 30px;
+            padding: 30px;
+            background-color: white;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .watch-btn {
+            background-color: #1976d2;
+            color: white;
+            border: none;
+            padding: 25px 50px;
+            font-size: 26px;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 25px;
+            font-weight: bold;
+            box-shadow: 0 6px #1565c0;
+        }
+        .watch-btn:active {
+            box-shadow: 0 2px #1565c0;
+            transform: translateY(4px);
+        }
+        h1 { margin-bottom: 10px; }
+        p { font-size: 18px; color: #555; }
+        .snow-icon { font-size: 40px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="movie-card">
+        <div class="snow-icon">❄️</div>
+        <h1>The Gruffalo's Child</h1>
+        <p>A brave little Gruffalo goes into the snow...</p>
+        
+        <a href="https://iview.abc.net.au/show/gruffalo-s-child" class="watch-btn">❄️ WATCH MOVIE</a>
+    </div>
+
+    <script>
+        // Automatic redirect to ABC iview after 4 seconds
+        setTimeout(function(){
+            window.location.href = "https://iview.abc.net.au/show/gruffalo-s-child";
+        }, 4000);
+    </script>
+</body>
+</html>
